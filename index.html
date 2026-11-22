@@ -68,11 +68,16 @@ footer .ig { color: var(--cream); text-decoration: none; border-bottom: 1px soli
   .btn:active { transform: none; }
   .toast, .toast.on { transform: translate(-50%, 0); }
 }
+.back-guide { display:inline-flex; align-items:center; gap:.45em; min-height:44px; margin:0 0 .45em; color:inherit; font:600 .95rem/1.25 system-ui,sans-serif; text-decoration:underline; text-underline-offset:.22em; }
+.back-guide:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+header:has(.back-guide) { padding-top:12px; }
+footer .back-guide { margin:.4em 0 0; color:inherit; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
+    <a class="back-guide" href="/#rehber-yapay-zeka-videolari"><span aria-hidden="true">←</span> Rehberlere dön</a>
     <div class="kicker">Videodaki 3 video</div>
     <h1>Kaydırmak yerine bu 3 video</h1>
     <p>Yapay zekâyı sıfırdan öğrenmek isteseydim bu sırayla izlerdim. Üçünü de izledim; her biri bir öncekinin üstüne koyuyor.</p>
@@ -115,7 +120,7 @@ footer .ig { color: var(--cream); text-decoration: none; border-bottom: 1px soli
     <p>Yapay zekânın suyunu sıkıyoruz: her gün bir araç, bir ayar ya da bir kısa yol paylaşıyorum. Takipte kal: <a class="ig" href="https://www.instagram.com/itskeremozdemir/">@itskeremozdemir</a></p>
     <div class="btns">
       <button class="btn" type="button" id="share">Bu sayfayı gönder</button>
-      <a class="btn ghost" href="https://keremozdemir12.github.io/">Diğer rehberler</a>
+      <a class="btn ghost" href="/#rehber-yapay-zeka-videolari">Rehberlere dön</a>
     </div>
   </footer>
 </div>
